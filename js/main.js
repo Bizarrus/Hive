@@ -7,7 +7,6 @@ class Main {
 	HiveServer = 'https://plugin.hivemoderation.com/api/v1/image/ai_detection';
 	Magic = '#analyze/';
 	Engines = {
-		googleimages: 'https://www.google.com/searchbyimage?image_url={0}&client=app',
 		googlelens: 'https://lens.google.com/uploadbyurl?url={0}&hl=en&re=df&vpw=1920&vph=1080&st=${+ new Date()}&ep=ccm&s=4',
 		yandex: 'https://yandex.com/images/search?url={0}&rpt=imageview&crop=0;0;1;1',
 		tineye: 'https://www.tineye.com/search/?url={0}'
