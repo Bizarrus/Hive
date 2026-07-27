@@ -479,7 +479,11 @@ class Main {
 		document.querySelector('.modal-footer .dropup').classList.remove('hide');
 
 		Object.keys(this.Engines).forEach((name) => {
-			document.querySelector('[data-icon="' + name + '"]').setAttribute('href', this.format(this.Engines[name], encodeURIComponent(image)));
+			try {
+				document.querySelector('[data-icon="' + name + '"]').setAttribute('href', this.format(this.Engines[name], encodeURIComponent(image)));
+			} catch(error) {
+				console.warn('Missing engine', name, error);
+			}
 		});
 
 		document.querySelector('[data-icon="all"]').dataset.source = image;
